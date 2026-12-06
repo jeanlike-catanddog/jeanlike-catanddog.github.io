@@ -214,6 +214,8 @@ background:linear-gradient(var(--sky1),var(--sky2));box-shadow:inset 0 0 0 8px v
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .note{display:flex;gap:10px;align-items:start;padding:12px 14px;border:2px dashed var(--line);border-radius:var(--r);font-size:15px}
 .note .ic{width:22px;height:22px;margin-top:2px}
+.note.partner{border-style:solid;background:var(--pinkL)}
+.note a{color:var(--pinkT);font-weight:700}
 
 /* 心情漂流瓶：它自己的海洋配色 */
 .seaBand{background:var(--sea);color:var(--seaInk);border-bottom:3px solid var(--seaInk);position:relative;overflow:hidden;--line:var(--seaInk)}
@@ -429,12 +431,13 @@ background:linear-gradient(var(--sky1),var(--sky2));box-shadow:inset 0 0 0 8px v
     <div class="roles px">
       <h3>我負責什麼</h3>
       <ol id="roles"></ol>
-      <div class="note"><i class="ic" data-ic="laptop"></i><span>所有程式都是我跟 AI（Claude）一起完成的：我想點子、定方向、試玩找問題，AI 幫我寫成程式。</span></div>
+      <div class="note"><i class="ic" data-ic="laptop"></i><span>網站的程式是我跟 AI（Claude）一起完成的：我想點子、定方向、試玩找問題，AI 幫我寫成程式。</span></div>
+      <div class="note partner"><i class="ic" data-ic="heart"></i><span>網站規模變大以後，後端的虛擬機和後台系統由合作夥伴 <a href="https://github.com/YouCheng0617">宥成</a> 負責建置。</span></div>
     </div>
     <div class="tech px">
       <h3>用到的技術</h3>
       <div class="chips" id="tech"></div>
-      <p style="font-size:15px">純前端網頁 App 放在 GitHub Pages，後端用 Supabase 做資料庫和即時同步。有防作弊、權限控管和隱私保護，跟別的小窩配對時看不到真名。</p>
+      <p style="font-size:15px">純前端網頁 App 放在 GitHub Pages，後端用 Supabase 做資料庫和即時同步，後期再加上宥成架設的虛擬機和後台系統。有防作弊、權限控管和隱私保護，跟別的小窩配對時看不到真名。</p>
     </div>
   </div>
 </div></section>
@@ -481,7 +484,7 @@ background:linear-gradient(var(--sky1),var(--sky2));box-shadow:inset 0 0 0 8px v
       <div class="row" style="margin-top:12px"><span class="tag">合作作品</span><span class="tag">設計進行中</span><span class="tag">我負責：風格與美術設計</span></div>
       <p class="lead">兩個人連線的回合制領土爭奪遊戲：選一個國家、定好首都，一路往空地擴張。</p>
       <p>領土碰在一起就要開戰，進攻的一方擲 12 面骰：大成功就搶下那塊地，大失敗反而會賠掉拿來進攻的土地。先攻下對方首都兩次的人獲勝。</p>
-      <p>畫面風格、圖片和介面這些要設計的東西都是我做的；遊戲功能和系統架構由合作夥伴負責。</p>
+      <p>畫面風格、圖片和介面這些要設計的東西都是我做的；遊戲功能和系統架構由合作夥伴 <a href="https://github.com/YouCheng0617">宥成</a> 負責。</p>
       <div class="row" style="margin-top:16px"><a class="btn red" href="https://jiangyu-dice-war.vercel.app/">打開看看</a></div>
       <p class="small" style="margin-top:10px">還在設計中，畫面之後會再更新。</p>
     </div>
