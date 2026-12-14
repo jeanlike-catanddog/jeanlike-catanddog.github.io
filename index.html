@@ -234,6 +234,14 @@ background:linear-gradient(var(--sky1),var(--sky2));box-shadow:inset 0 0 0 8px v
 .bottleArt .b:nth-child(2){left:14%;top:42%}.bottleArt .b:nth-child(3){left:44%;top:56%;width:16%;animation-delay:.8s}.bottleArt .b:nth-child(4){left:70%;top:40%;width:18%;animation-delay:1.6s}
 .bottleArt .weed{position:absolute;bottom:0;width:10px;background:#7cc7a5;border:2px solid var(--seaInk)}
 @keyframes float{50%{transform:translateY(-8px) rotate(-6deg)}}
+.tag.award{display:inline-flex;align-items:center;gap:4px;background:#ffe9a8;color:#6b4a1f;border-color:#b8862e}
+.tag.award .ic{width:16px;height:16px}
+.awardCard{display:flex;align-items:center;gap:12px;margin:0 0 16px;padding:12px 16px;border:3px solid #b8862e;border-radius:14px;background:linear-gradient(135deg,#fff4cc,#ffe39a);color:#5a3b10;text-decoration:none;box-shadow:0 4px 0 #b8862e;transition:transform .15s}
+.awardCard:hover{transform:translateY(-2px)}
+.awardCard .ic{width:34px;height:34px;flex:none;animation:bob 2.4s steps(2) infinite}
+.awardCard span{flex:1;font-size:15px;line-height:1.5}
+.awardCard b{display:block;font-weight:400;font-size:17px}
+.awardCard em{font-style:normal;font-size:14px;white-space:nowrap;border-bottom:2px solid currentColor}
 .seaGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-bottom:28px}
 .seaGrid.one{grid-template-columns:minmax(0,1fr)}
 .seaCard{padding:20px}
@@ -401,7 +409,7 @@ background:linear-gradient(var(--sky1),var(--sky2));box-shadow:inset 0 0 0 8px v
     <a class="cart meow px" href="#meow"><div class="lab"><i data-cat="orange" data-k="happy" style="width:100%"></i></div>
       <div><h3>喵喵小窩</h3><p>給兩個人、一家人或自己用的像素風私人小空間。</p><p class="small">個人作品（後端與宥成合作）・2026</p></div></a>
     <a class="cart sea px" href="#sea"><div class="lab"><i data-ic="bottle" style="width:80%"></i></div>
-      <div><h3>心情漂流瓶</h3><p>匿名抒發心情的海洋風社群網站，整體風格、版面和吉祥物由我設計。</p><p class="small">五專資管科專題・2026</p></div></a>
+      <div><h3>心情漂流瓶</h3><p>匿名抒發心情的海洋風社群網站，整體風格、版面和吉祥物由我設計。</p><p class="small">五專資管科專題・專題成果展第三名</p></div></a>
     <a class="cart ink px" href="#dice"><div class="lab"><span class="seal">疆</span></div>
       <div><h3>疆域骰戰</h3><p>兩人連線、擲骰搶地盤的回合制遊戲，風格和美術由我設計。</p><p class="small">合作作品・設計中</p></div></a>
   </div>
@@ -446,8 +454,9 @@ background:linear-gradient(var(--sky1),var(--sky2));box-shadow:inset 0 0 0 8px v
   <div class="seaTop">
     <div>
       <h2>心情漂流瓶</h2>
-      <div class="row" style="margin-top:12px"><span class="tag">五專資管科專題</span><span class="tag">整體風格・版面配置</span><span class="tag">吉祥物設計</span></div>
+      <div class="row" style="margin-top:12px"><span class="tag award"><i class="ic" data-ic="crown"></i>專題成果展 第三名</span><span class="tag">五專資管科專題</span><span class="tag">整體風格・版面配置</span><span class="tag">吉祥物設計</span></div>
       <p class="lead">把心事裝進瓶子丟進海裡，讓懂的人撿起來留言陪伴。</p>
+      <a class="awardCard" href="https://cidsexhibition.nutc.edu.tw/2026/awards"><i class="ic" data-ic="crown"></i><span><b>2026 資訊與流通學院專題成果展</b>數位內容與多媒體應用領域・第三名</span><em>看得獎名單</em></a>
       <p>我以「海洋」為主題，把首頁設計成一片海底大廳，每則心事都是一個漂浮的漂流瓶，再用顏色區分不同的心情海域。吉祥物海兔和小助理也是我設計的，牠們陪著大家，讓抒發情緒變得溫柔、不沉重。</p>
       <p>我也設計了第二套「像素風格」，網站和海兔養成記遊戲都能一鍵切換。</p>
       <div class="row" style="margin-top:16px"><a class="btn sb" href="https://drift-bottles.xyz/"><i data-ic="bottle"></i>打開看看</a></div>
@@ -466,6 +475,7 @@ background:linear-gradient(var(--sky1),var(--sky2));box-shadow:inset 0 0 0 8px v
         <tr><th>網址</th><td><a href="https://drift-bottles.xyz/">drift-bottles.xyz</a></td></tr>
         <tr><th>專題</th><td>國立臺中科技大學 五專資管科 專題（2026）</td></tr>
         <tr><th>指導老師</th><td>國立臺中科技大學 <a href="https://im.nutc.edu.tw/p/426-1063-98.php?Lang=zh-tw">陳美鐘老師</a></td></tr>
+        <tr><th>得獎</th><td><a href="https://cidsexhibition.nutc.edu.tw/2026/awards">2026 資訊與流通學院專題成果展</a>・數位內容與多媒體應用領域 第三名</td></tr>
         <tr><th>我的角色</th><td>網站整體風格設計、版面配置、吉祥物海兔和小助理設計</td></tr>
       </tbody></table></div>
   </div>
