@@ -413,14 +413,14 @@ background:linear-gradient(var(--sky1),var(--sky2));box-shadow:inset 0 0 0 8px v
       <h2>喵喵小窩</h2>
       <div class="tags"><span class="tag">像素風 PWA</span><span class="tag">2026/11/8 開始</span><span class="tag">企劃・設計・測試・營運</span></div>
       <p class="lead">一個給情侶、閨蜜、兄弟、家人（最多 6 人）或自己用的私人小空間。用手機打開就能用，也可以安裝成 App。</p>
-      <div class="row" style="margin-top:16px"><a class="btn pk" href="https://meow-nest.github.io/"><i data-ic="home"></i>打開看看</a><a class="btn" href="https://github.com/meow-nest/meow-nest.github.io"><i data-ic="laptop"></i>看程式</a></div>
-      <p class="small" style="margin-top:10px">要有邀請碼才能進到小窩裡面。喵喵小窩是用 meow-nest 這個組織發布的。</p>
+      <div class="row" style="margin-top:16px"><a class="btn pk" href="https://meow-nest.github.io/"><i data-ic="home"></i>打開看看</a><a class="btn" href="https://github.com/meow-nest/meow-nest.github.io"><i data-ic="laptop"></i>看程式</a><a class="btn" href="https://jeanlike-catanddog.github.io/meow/"><i data-ic="star"></i>單人版：喵喵小小窩</a></div>
+      <p class="small" style="margin-top:10px">要有邀請碼才能進到小窩裡面；「喵喵小小窩」是不用邀請碼、一個人就能玩的單人遊戲站。喵喵小窩是用 meow-nest 這個組織發布的。</p>
     </div>
     <div class="stats">
-      <div class="stat px"><b>30+</b><span>個小遊戲</span></div>
-      <div class="stat px"><b>87 則</b><span>更新公告（到 12/14）</span></div>
+      <div class="stat px"><b>33</b><span>個小遊戲</span></div>
+      <div class="stat px"><b>555 次</b><span>更新（11/8～12/14）</span></div>
       <div class="stat px"><b>5000+</b><span>默契題，每種模式</span></div>
-      <div class="stat px"><b>4 種</b><span>鍵盤語言：注音、拼音、粵拼、日文</span></div>
+      <div class="stat px"><b>5 種</b><span>鍵盤語言（注音、拼音、粵拼、日文、英文）</span></div>
     </div>
   </div>
   <div class="shots" id="shots" tabindex="0" aria-label="喵喵小窩手機截圖"></div>
@@ -432,12 +432,12 @@ background:linear-gradient(var(--sky1),var(--sky2));box-shadow:inset 0 0 0 8px v
       <h3>我負責什麼</h3>
       <ol id="roles"></ol>
       <div class="note"><i class="ic" data-ic="laptop"></i><span>網站的程式是我跟 AI（Claude）一起完成的：我想點子、定方向、試玩找問題，AI 幫我寫成程式。</span></div>
-      <div class="note partner"><i class="ic" data-ic="heart"></i><span>2026/12/8 起，小窩搬到自己租的主機（Vultr 東京，Node.js＋PostgreSQL），人多的時候也不用排隊。主機和後端由合作夥伴 <a href="https://github.com/YouCheng0617">宥成</a> 負責架設和維護。</span></div>
+      <div class="note partner"><i class="ic" data-ic="heart"></i><span>2026/12/8 起，小窩搬到自己租的主機（Vultr 東京），人多的時候也不用排隊。主機和後端（伺服器、資料庫）由合作夥伴 <a href="https://github.com/YouCheng0617">宥成</a> 負責架設和維護。</span></div>
     </div>
     <div class="tech px">
       <h3>用到的技術</h3>
       <div class="chips" id="tech"></div>
-      <p style="font-size:15px">前端是純網頁 App（PWA），放在 GitHub Pages。後端一開始用 Supabase，2026/12/8 起搬到宥成架設的自有主機（Node.js＋PostgreSQL），前端照樣用 supabase-js 連線。有防作弊、權限控管和隱私保護，跟別的小窩配對時看不到真名。</p>
+      <p style="font-size:15px">前端是放在 GitHub Pages 的網頁 App（PWA）。一開始後端用 Supabase，網站變大後在 2026/12/8 搬到宥成架設的主機（Vultr 東京，Node.js＋PostgreSQL），壓力測試 800 人同時在線也很穩，每天自動備份。有防作弊、防 XSS、權限控管和隱私保護，跟別的小窩配對時看不到真名；通話的聲音和畫面直接在手機之間傳，不經過伺服器。</p>
     </div>
   </div>
 </div></section>
@@ -540,21 +540,21 @@ background:linear-gradient(var(--sky1),var(--sky2));box-shadow:inset 0 0 0 8px v
 {
 const $=s=>document.querySelector(s);
 document.documentElement.classList.add("js");
-const shots=[["首頁","meow1.jpg"],["聊天室","meow2.jpg"],["注音鍵盤","meow3.jpg"],["五子棋","meow4.jpg"],["貓貓股市","meow5.jpg"],["貓貓的一生","meow6.jpg"]];
+const shots=[["首頁","meow1.jpg"],["聊天室","meow2.jpg"],["注音鍵盤","meow3.jpg"],["五子棋","meow4.jpg"],["貓貓股市","meow5.jpg"],["貓貓的一生","meow6.jpg"],["咪的小碗","meow7.jpg"],["脆皮捏捏","meow8.jpg"],["喵喵打字","meow9.jpg"],["記帳","meow10.jpg"]];
 $("#shots").innerHTML=shots.map(([n,f])=>`<figure class="shot"><div class="phone"><img src="${f}" width="480" height="985" loading="lazy" alt="喵喵小窩的${n}畫面"></div><figcaption>${n}</figcaption></figure>`).join("");
-const feats=[["chat","聊天室","貼圖、表情回應、定時訊息，還能語音和視訊通話；家人模式可以全家一起通話。"],
-["keys","喵喵鍵盤","自製的像素鍵盤：注音之外還會拼音、粵拼、日文，有超多種按鍵聲，也能換成自己的照片。"],
-["board","30 多個小遊戲","五子棋、西洋棋、暗棋、撞球、你畫我猜、默契大考驗、貓貓股市、貓貓的一生，還有新的捏捏喵、脆皮捏捏、咪的小碗……"],
+const feats=[["chat","聊天室","貼圖、表情回應、定時訊息，還有語音／視訊通話；家人模式可以全家一起通話（語音最多 6 人）。"],
+["keys","喵喵鍵盤","自製的像素鍵盤：注音、拼音、粵拼、日文、英文都能打，35 種按鍵聲音，還能換成 iPhone／Android 款式或放自己的照片。"],
+["board","33 個小遊戲","五子棋、西洋棋、暗棋、海戰、撞球、你畫我猜、默契大考驗、咪的小碗、喵喵打字、捏捏喵、脆皮捏捏、貓貓股市、貓貓的一生……"],
 ["search","跟別的小窩一起玩","隨機配對其他小窩的人，匿名、只能用固定短句，可以檢舉和封鎖。"],
-["home","家人模式","最多 6 人，可以觀戰、全家一起玩、一起打卡、全家通話。"],
-["crown","養成和收集","等級稱號（Lv40 有像素翅膀）、全站排行榜、壽星貓、乞丐貓、雪之女王喵等特別小貓。"],
-["memo","生活小工具","記事本可以設提醒，還有一起記帳、自動算誰欠誰、存錢目標和願望清單。"],
-["star","節日活動","聖誕節小窩換上聖誕裝、一起布置聖誕樹，冬日任務集雪花換限定貓咪。"],
-["laptop","手機電腦一起用","輸入 6 位數字或掃 QR code 就能連結另一台裝置；有推播通知，電腦和平板會自動放大。"]];
+["home","家人模式","最多 6 人：可以觀戰、在聊天室邀請家人一起玩、全家一起打卡，也能全家一起玩賓果、釣魚、你畫我猜。"],
+["crown","養成和收集","等級稱號（Lv40 有像素翅膀）、全站排行榜、限定小貓：冬日任務「雪之女王喵」、壽星貓、睡衣小貓、乞丐貓。"],
+["memo","生活小工具","共用記事本（可以設提醒）、一起記帳（自動算誰欠誰、花錢日曆）、存錢目標和願望清單，還有幫你做決定的「幫我選」。"],
+["gift","節日和感謝","聖誕節小窩換上聖誕裝、大家一起掛裝飾的聖誕樹；3D 感謝走廊貼滿贊助者的便利貼。"],
+["bell","用起來很安心","手機推播、站長公告卡片、每週六日的修 bug 回報區；換手機用 6 位數字或 QR code 就能連結，電腦和平板會自動放大。"]];
 $("#feats").innerHTML=feats.map(([ic,t,d])=>`<div class="feat px"><div class="t"><i class="ic" data-ic="${ic}"></i><h3>${t}</h3></div><p>${d}</p></div>`).join("");
-const roles=[["memo","企劃","想功能、排先後順序"],["flower","介面風格","像素小貓、粉色系、俐方體字型"],["search","測試","每次更新自己先試玩、找問題"],["chat","聽回饋改版","看大家的回饋，一直改到好用"]];
+const roles=[["memo","企劃","想功能、排先後順序"],["flower","介面風格","像素小貓、粉色系、俐方體字型"],["search","測試","每次更新自己先試玩、找問題"],["chat","聽回饋改版","回報信箱、每週六日修 bug，一直改到好用"]];
 $("#roles").innerHTML=roles.map(([ic,t,d])=>`<li><b><i class="ic" data-ic="${ic}"></i>${t}</b><span>${d}</span></li>`).join("");
-$("#tech").innerHTML=["PWA","GitHub Pages","自架主機（Vultr 東京）","Node.js","PostgreSQL","即時同步","防作弊","權限控管","隱私保護"].map(t=>`<span class="tag">${t}</span>`).join("");
+$("#tech").innerHTML=["PWA","GitHub Pages","自架主機（Vultr 東京）","Node.js","PostgreSQL","即時同步","WebRTC 通話","防作弊","防 XSS","權限控管","隱私保護"].map(t=>`<span class="tag">${t}</span>`).join("");
 const li=a=>a.map(([b,t])=>`<li><i class="dot"></i><span><b>${b}</b>：${t}</span></li>`).join("");
 $("#seaStyle").innerHTML=li([["海洋主題","海底光影、氣泡和海草，安靜的深海感"],["漂流瓶介面","每則心事是一個漂浮的玻璃瓶"],["心情配色","五種心情海域，各有代表色和表情"],["吉祥物","我設計的海兔和小助理，在畫面裡漂浮、說鼓勵的話"],["雙風格","原本風格和復古像素風一鍵切換"]]);
 $("#seaLayout").innerHTML=li([["上方導覽列","網站名稱、遊樂場、新手教學、搜尋、通知、帳號"],["首頁中央","「今日一題」和「我的海域」，下面排漂流瓶"],["左右抽屜","左邊熱門海域排行，右邊海神殿規"],["畫面底部","心情海域分類列，右下角「呼喚海流」"],["裝飾細節","左下角的小魚缸和漂浮的小助理"]]);
