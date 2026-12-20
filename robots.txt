@@ -1,0 +1,18 @@
+# 禁止 AI 爬蟲與模型訓練用的爬蟲（整個 jeanlike-catanddog.github.io 網域，含 /meow/ 喵喵小小窩）
+User-agent: GPTBot
+User-agent: ChatGPT-User
+User-agent: OAI-SearchBot
+User-agent: ClaudeBot
+User-agent: Claude-Web
+User-agent: anthropic-ai
+User-agent: Google-Extended
+User-agent: CCBot
+User-agent: PerplexityBot
+User-agent: Applebot-Extended
+User-agent: Bytespider
+User-agent: Meta-ExternalAgent
+User-agent: Amazonbot
+Disallow: /
+
+User-agent: *
+Allow: /
