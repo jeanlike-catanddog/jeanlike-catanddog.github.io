@@ -242,6 +242,15 @@ background:linear-gradient(var(--sky1),var(--sky2));box-shadow:inset 0 0 0 8px v
 .awardCard span{flex:1;font-size:15px;line-height:1.5}
 .awardCard b{display:block;font-weight:400;font-size:17px}
 .awardCard em{font-style:normal;font-size:14px;white-space:nowrap;border-bottom:2px solid currentColor}
+.newBox{display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px;align-items:center;padding:20px 24px;margin-bottom:28px;background:linear-gradient(135deg,var(--card),var(--pinkL))}
+.newPh{max-width:200px}
+.newTx{display:grid;gap:10px;align-content:start}
+.newTx .tag{justify-self:start}
+.newTx h3{font-size:26px}
+.newList{margin:0;padding:0;list-style:none;display:grid;gap:6px;font-size:15px}
+.newList li{display:grid;grid-template-columns:14px minmax(0,1fr);gap:8px}
+.newList li::before{content:"";width:8px;height:8px;margin-top:8px;background:var(--pink);box-shadow:0 0 0 2px var(--line)}
+@media(max-width:600px){.newBox{grid-template-columns:minmax(0,1fr);padding:16px}.newPh{max-width:170px;justify-self:center}}
 .seaGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-bottom:28px}
 .seaGrid.one{grid-template-columns:minmax(0,1fr)}
 .seaCard{padding:20px}
@@ -422,13 +431,28 @@ background:linear-gradient(var(--sky1),var(--sky2));box-shadow:inset 0 0 0 8px v
       <div class="tags"><span class="tag">像素風 PWA</span><span class="tag">2026/11/8 開始</span><span class="tag">企劃・設計・測試・營運</span></div>
       <p class="lead">一個給情侶、閨蜜、兄弟、家人（最多 6 人）或自己用的私人小空間。用手機打開就能用，也可以安裝成 App。</p>
       <div class="row" style="margin-top:16px"><a class="btn pk" href="https://meow-nest.github.io/"><i data-ic="home"></i>打開看看</a><a class="btn" href="https://github.com/meow-nest/meow-nest.github.io"><i data-ic="laptop"></i>看程式</a><a class="btn" href="https://jeanlike-catanddog.github.io/meow/"><i data-ic="star"></i>單人版：喵喵小小窩</a></div>
-      <p class="small" style="margin-top:10px">要有邀請碼才能進到小窩裡面；「喵喵小小窩」是不用邀請碼、一個人就能玩的單人遊戲站。喵喵小窩是用 meow-nest 這個組織發布的。</p>
+      <p class="small" style="margin-top:10px">要有邀請碼才能進到小窩裡面；「喵喵小小窩」是不用邀請碼、一個人就能玩的單人遊戲站。喵喵小窩是用 meow-nest 這個組織發布的，程式碼公開展示，但保留所有權利。</p>
     </div>
     <div class="stats">
       <div class="stat px"><b>33</b><span>個小遊戲</span></div>
-      <div class="stat px"><b>555 次</b><span>更新（11/8～12/14）</span></div>
+      <div class="stat px"><b>607 次</b><span>更新（11/8～12/22）</span></div>
       <div class="stat px"><b>5000+</b><span>默契題，每種模式</span></div>
       <div class="stat px"><b>5 種</b><span>鍵盤語言（注音、拼音、粵拼、日文、英文）</span></div>
+    </div>
+  </div>
+  <div class="newBox px">
+    <div class="phone newPh"><img src="meow11.jpg" width="480" height="985" loading="lazy" alt="喵喵電子寵物的寵物機畫面，螢幕裡有一顆蛋"></div>
+    <div class="newTx">
+      <span class="tag award"><i class="ic" data-ic="star"></i>NEW・12/21</span>
+      <h3>喵喵電子寵物</h3>
+      <p>下面選單多了一台「寵物機」，從一顆蛋開始，照真實的時間把小貓養大：孵蛋 5 分鐘，大約 21 天長成老貓，蛋會孵出 4 種品種之一。</p>
+      <ul class="newList">
+        <li>餵飯、洗澡、陪牠玩小遊戲、出門散步、換裝、逛商店</li>
+        <li>要關燈讓牠睡覺：沒關燈、半夜開燈，隔天會睡不飽、出現黑眼圈</li>
+        <li>晚上開燈可以叫醒牠陪玩，玩完牠會自己回去睡</li>
+        <li>生病要記得打針，太久沒照顧牠會離家出走</li>
+        <li>跨小窩配對、生小貓正在開發中</li>
+      </ul>
     </div>
   </div>
   <div class="shots" id="shots" tabindex="0" aria-label="喵喵小窩手機截圖"></div>
@@ -550,16 +574,16 @@ background:linear-gradient(var(--sky1),var(--sky2));box-shadow:inset 0 0 0 8px v
 {
 const $=s=>document.querySelector(s);
 document.documentElement.classList.add("js");
-const shots=[["首頁","meow1.jpg"],["聊天室","meow2.jpg"],["注音鍵盤","meow3.jpg"],["五子棋","meow4.jpg"],["貓貓股市","meow5.jpg"],["貓貓的一生","meow6.jpg"],["咪的小碗","meow7.jpg"],["脆皮捏捏","meow8.jpg"],["喵喵打字","meow9.jpg"],["記帳","meow10.jpg"]];
+const shots=[["首頁","meow1.jpg"],["電子寵物","meow11.jpg"],["寵物說明書","meow12.jpg"],["聊天室","meow2.jpg"],["注音鍵盤","meow3.jpg"],["五子棋","meow4.jpg"],["貓貓股市","meow5.jpg"],["貓貓的一生","meow6.jpg"],["咪的小碗","meow7.jpg"],["脆皮捏捏","meow8.jpg"],["喵喵打字","meow9.jpg"],["記帳","meow10.jpg"]];
 $("#shots").innerHTML=shots.map(([n,f])=>`<figure class="shot"><div class="phone"><img src="${f}" width="480" height="985" loading="lazy" alt="喵喵小窩的${n}畫面"></div><figcaption>${n}</figcaption></figure>`).join("");
 const feats=[["chat","聊天室","貼圖、表情回應、定時訊息，還有語音／視訊通話；家人模式可以全家一起通話（語音最多 6 人）。"],
 ["keys","喵喵鍵盤","自製的像素鍵盤：注音、拼音、粵拼、日文、英文都能打，35 種按鍵聲音，還能換成 iPhone／Android 款式或放自己的照片。"],
 ["board","33 個小遊戲","五子棋、西洋棋、暗棋、海戰、撞球、你畫我猜、默契大考驗、咪的小碗、喵喵打字、捏捏喵、脆皮捏捏、貓貓股市、貓貓的一生……"],
 ["search","跟別的小窩一起玩","隨機配對其他小窩的人，匿名、只能用固定短句，可以檢舉和封鎖。"],
-["home","家人模式","最多 6 人：可以觀戰、在聊天室邀請家人一起玩、全家一起打卡，也能全家一起玩賓果、釣魚、你畫我猜。"],
-["crown","養成和收集","等級稱號（Lv40 有像素翅膀）、全站排行榜、限定小貓：冬日任務「雪之女王喵」、壽星貓、睡衣小貓、乞丐貓。"],
+["home","家人模式","最多 6 人：家人版默契大考驗（任兩位家人一組答題）、觀戰、在聊天室邀請家人一起玩、全家打卡，也能全家一起玩賓果、釣魚、你畫我猜。"],
+["crown","養成和收集","等級稱號（Lv40 有像素翅膀，也能換回喜歡的舊稱號）、全站排行榜、買飾品前先用試衣鏡試戴；限定小貓有雪之女王喵、女僕貓、壽星貓、睡衣小貓、乞丐貓。"],
 ["memo","生活小工具","共用記事本（可以設提醒）、一起記帳（自動算誰欠誰、花錢日曆）、存錢目標和願望清單，還有幫你做決定的「幫我選」。"],
-["gift","節日和感謝","聖誕節小窩換上聖誕裝、大家一起掛裝飾的聖誕樹；3D 感謝走廊貼滿贊助者的便利貼。"],
+["gift","節日和感謝","聖誕節小窩換上聖誕裝、放鐵琴版聖誕音樂，大家一起掛裝飾的聖誕樹；3D 感謝走廊貼滿贊助者的便利貼。"],
 ["bell","用起來很安心","手機推播、站長公告卡片、每週六日的修 bug 回報區；換手機用 6 位數字或 QR code 就能連結，電腦和平板會自動放大。"]];
 $("#feats").innerHTML=feats.map(([ic,t,d])=>`<div class="feat px"><div class="t"><i class="ic" data-ic="${ic}"></i><h3>${t}</h3></div><p>${d}</p></div>`).join("");
 const roles=[["memo","企劃","想功能、排先後順序"],["flower","介面風格","像素小貓、粉色系、俐方體字型"],["search","測試","每次更新自己先試玩、找問題"],["chat","聽回饋改版","回報信箱、每週六日修 bug，一直改到好用"]];
